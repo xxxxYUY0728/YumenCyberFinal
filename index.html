@@ -150,7 +150,7 @@ Macro.add('clock1', {
     handler() {
         const $out = $(this.output);
         
-        // 只执行一次：获取当前时间并格式化
+        //
         function getStaticTime() {
             const d = new Date();
             const day = String(d.getDate()).padStart(2,'0');
@@ -163,7 +163,7 @@ Macro.add('clock1', {
             return `${h}:${m}:${s}`;
         }
 
-        // 只设置一次文本，不刷新、不跳动
+        // 
         $out.text(getStaticTime());
     }
 });
@@ -175,7 +175,7 @@ Macro.add('clock1', {
             let html = this.payload[0].contents;
             const $out = $(this.output);
 
-            // 把 Twine 换行自动转成 <br>
+            //
             html = html.replace(/\n/g, "<br>");
             let pos = 0;
 
@@ -258,13 +258,13 @@ Prosthetic Component Cooling.exe 100%
 &lt;/span&gt;
 &lt;&lt;/nobr&gt;&gt;
 &lt;&lt;type1 30ms&gt;&gt;
-Welcome to City of Yumen 市民，欢迎来到屿门城。&lt;&lt;/type1&gt;&gt;
+Welcome to City of Yumen 居民，欢迎来到屿门城。「恒」‌与我们同在，&lt;&lt;/type1&gt;&gt;
 &lt;/span&gt;
 &lt;&lt;timed 10s&gt;&gt;[[►用户登录|用户登入]]&lt;&lt;/timed&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;</tw-passagedata><tw-passagedata pid="2" name="1.2" tags="" position="475,250" size="100,100">5月23日23时，全城网域已修复完成。
 「恒」‌与你们同在。
 
-[[返回主面板◀|初始界面]]</tw-passagedata><tw-passagedata pid="3" name="前往室外" tags="" position="750,275" size="100,100">&lt;span style=&quot;color: #22D398; text-shadow: 0 0 6px #22D398, 0 0 10px #22D398;&quot;&gt;
+[[►返回主面板|初始界面]]</tw-passagedata><tw-passagedata pid="3" name="前往室外" tags="" position="750,275" size="100,100">&lt;span style=&quot;color: #22D398; text-shadow: 0 0 6px #22D398, 0 0 10px #22D398;&quot;&gt;
 &lt;&lt;nobr&gt;&gt; &lt;警报 检测到电磁干扰 &gt;&lt;&lt;/nobr&gt;&gt; 
 &lt;/span&gt;
 显示屏，灯管，砸毁的飞行艇。
@@ -290,7 +290,7 @@ Welcome to City of Yumen 市民，欢迎来到屿门城。&lt;&lt;/type1&gt;&gt;
 非常...松散，这时要求准点上班多少有些败坏人性。
 &lt;&lt;elseif $Loca == 2&gt;&gt;再往前走，倒塌的商铺就多了起来。
 偶尔你也看见几座民房...家具和设备落在街旁，
-人大抵早就疏散了。
+人大概已经疏散了。
 &lt;&lt;elseif $Loca == 3&gt;&gt;再往前走，地面不时涌起一阵荧绿色。
 积水。冷却池的冷却液。
 你绕了绕路——那味道刺鼻。
@@ -304,12 +304,12 @@ Welcome to City of Yumen 市民，欢迎来到屿门城。&lt;&lt;/type1&gt;&gt;
 
 &lt;&lt;linkreplace&quot;►...喂？！走路看路啊？！&quot;&gt;&gt;
 
-”快跑啊！快跑！！“
+“快跑啊！快跑！！”
 
 那人身着绿色防护服，
 边跑边冲你指指道路前方。
 
-”Ta还有意识...Ta活过来了，快跑！&quot;
+“他还有意识...他活过来了，快跑！”&quot;
 
 [[►扭头开跑|街巷-离开01]]
 [[►发生什么事了|街巷-等待01]]
@@ -373,15 +373,15 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 人群围着你窃窃私语.
 而后一位工作员试探着向你走来。
 
-”市民，你没事吧。“
-&lt;&lt;linkreplace&quot;►看起来像没事？&quot;&gt;&gt;
+“请问...你还好吧？”
+&lt;&lt;linkreplace&quot;►我看起来像没事？&quot;&gt;&gt;
 
-”不好意思...我们的同事似乎出了些情况。所以...”
-”感谢你制止他。“
+“不好意思...我们的同事似乎出了些情况。所以...”
+“感谢你制止他。”
 
 &lt;&lt;linkreplace&quot;►......&quot;&gt;&gt;
-”你有...伤到哪里吗？”
-“如果需要去急救基站，我们可以送您一程。“
+“你有伤到哪里吗？”
+“如果需要去急救基站，我们可以送你一程。”
 
 [[►不需要|冲突解决-拒绝]]
 [[►去基站|基站谈话]]
@@ -397,14 +397,14 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 
 医生的脸色显得异样——不知是因为荧幕发绿，还是结果令人不安。
 &lt;&lt;linkreplace&quot;►......&quot;&gt;&gt;
-”你...最近不要再启动义体了。“
+“你...最近不要再启动义体了。”
 &lt;&lt;linkreplace&quot;►......？&quot;&gt;&gt;
-”具体情况不方便说，但是...“
-”这是「恒」‌的要求。“
+“具体情况不方便说，但是...”
+“这是「恒」‌的要求。”
 
 医生叹了口气。
-”等这阵子过后，再来基站做一次扫描吧，直接找我就好。“
-”别忘记我刚才说的。“
+“等这阵子过后，再来基站做一次扫描，直接找我就好。”
+“大概就这些。”
 
 [[►离开基站|离开基站]]
 
@@ -542,7 +542,7 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 医生的声音一卡一卡。
 
 ”检查的结果已经出来了。“
-[[►如何|检查]]
+[[►怎么说|检查]]
 &lt;&lt;/linkreplace&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;</tw-passagedata><tw-passagedata pid="15" name="基站谈话" tags="" position="600,1075" size="100,100">屿门城仅有几家急救基站。
@@ -556,7 +556,7 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 又指了指你，比划比划。
 
 医生再向你指指检查室。
-”十五分钟，很快。“
+“十五分钟，很快。”
 
 &lt;&lt;linkreplace”►前往检查室“&gt;&gt;
 你没来由想到旧时代的医院与诊所。
@@ -593,7 +593,7 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 
 另一些人拿着照片。
 
-“不好意思，请问有看见我的家人吗？”
+“不好意思，请问有看见我家里人吗？”
 
 &lt;&lt;linkreplace&quot;►越过人群&quot;&gt;&gt;
 灰烟滚着火的裂痕，热浪扑来。
@@ -626,11 +626,11 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 &lt;&lt;/if&gt;&gt;
 &lt;&lt;delay 1000&gt;&gt;&lt;&lt;/delay&gt;&gt;
 &lt;&lt;linkreplace&quot;►看看身旁&quot;&gt;&gt;
-防毒面具们大多拿着小黑盒子。
+工作员们大多拿着小黑盒子。
 他们清点，整理。
 再将它们放到榕古集团标志的悬浮车上。
 
-另一些防毒面具正从坑的边缘爬出——递出新的盒子。
+另一些工作员正从坑的边缘爬出——递出新的盒子。
 听旁人说，那是榕古集团要的冲击坑底样本。
 
 &lt;&lt;linkreplace&quot;►往回走&quot;&gt;&gt;
@@ -700,10 +700,10 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 [[►空手格挡|冲突过程-徒手端]]
 &lt;&lt;elseif $Attack == 3&gt;&gt;
 只在一瞬。
-&lt;&lt;if $Cyber == 1&gt;&gt;眼睛。Ta钳住了你的眼睛。
-&lt;&lt;elseif $Cyber == 2&gt;&gt;手臂。Ta钳住了你的手臂。
-&lt;&lt;elseif $Cyber == 3&gt;&gt;脚腕。Ta钳住了你的脚腕。
-&lt;&lt;elseif $Cyber == 4&gt;&gt;后颈。Ta钳住了你的后颈。
+&lt;&lt;if $Cyber == 1&gt;&gt;眼睛。他钳住了你的眼睛。
+&lt;&lt;elseif $Cyber == 2&gt;&gt;手臂。他钳住了你的手臂。
+&lt;&lt;elseif $Cyber == 3&gt;&gt;脚腕。他钳住了你的脚腕。
+&lt;&lt;elseif $Cyber == 4&gt;&gt;后颈。他钳住了你的后颈。
 &lt;&lt;/if&gt;&gt;
 一阵诡异的电流攒动全身。
 &lt;&lt;linkreplace&quot;►......&quot;&gt;&gt;
@@ -789,8 +789,8 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 &lt;/span&gt;
 
 [[►......|系统故障03]]</tw-passagedata><tw-passagedata pid="24" name="系统故障03" tags="" position="1200,700" size="100,100">&lt;span style=&quot;color: #22D398; text-shadow: 0 0 6px #22D398, 0 0 10px #22D398;&quot;&gt;
-&lt;&lt;nobr&gt;&gt;&lt;&lt;delay 500&gt;&gt;&lt; 修复程序接入完毕 &gt;&lt;&lt;/delay&gt;&gt;&lt;&lt;/nobr&gt;&gt;
-&lt;&lt;nobr&gt;&gt;&lt;&lt;delay 500&gt;&gt;&lt; 系统连接中 请勿操作 &gt;&lt;&lt;/delay&gt;&gt;&lt;&lt;/nobr&gt;&gt; 
+&lt;&lt;nobr&gt;&gt;&lt;&lt;delay 500&gt;&gt;&lt; 修复程序加载完毕 &gt;&lt;&lt;/delay&gt;&gt;&lt;&lt;/nobr&gt;&gt;
+&lt;&lt;nobr&gt;&gt;&lt;&lt;delay 500&gt;&gt;&lt; 系统重启中 请勿操作 &gt;&lt;&lt;/delay&gt;&gt;&lt;&lt;/nobr&gt;&gt; 
 
 &lt;&lt;delay 1000&gt;&gt;[&lt;&lt;clock1&gt;&gt;] Security.exe 80%&lt;&lt;/delay&gt;&gt;
 &lt;&lt;delay 1200&gt;&gt;[&lt;&lt;clock1&gt;&gt;] Security.exe 90%&lt;&lt;/delay&gt;&gt;
@@ -861,10 +861,10 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 [[►空手格挡|街巷冲突-徒手端]]
 &lt;&lt;elseif $Attack == 3&gt;&gt;
 只在一瞬。
-&lt;&lt;if $Cyber == 1&gt;&gt;眼睛。Ta钳住了你的眼睛。
-&lt;&lt;elseif $Cyber == 2&gt;&gt;手臂。Ta钳住了你的手臂。
-&lt;&lt;elseif $Cyber == 3&gt;&gt;脚腕。Ta钳住了你的脚腕。
-&lt;&lt;elseif $Cyber == 4&gt;&gt;后颈。Ta钳住了你的后颈。
+&lt;&lt;if $Cyber == 1&gt;&gt;眼睛。他钳住了你的眼睛。
+&lt;&lt;elseif $Cyber == 2&gt;&gt;手臂。他钳住了你的手臂。
+&lt;&lt;elseif $Cyber == 3&gt;&gt;脚腕。他钳住了你的脚腕。
+&lt;&lt;elseif $Cyber == 4&gt;&gt;后颈。他钳住了你的后颈。
 &lt;&lt;/if&gt;&gt;
 一阵诡异的电流攒动全身。
 &lt;&lt;linkreplace&quot;►......&quot;&gt;&gt;
@@ -918,7 +918,7 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 
 &lt;&lt;linkreplace&quot;►谁？&quot;&gt;&gt;
 
-”你身手真不错，刚才好险呢....不是吗。“
+“你身手真不错，刚才好险呢....不是吗。”
 
 一个女孩的声音。
 
@@ -935,29 +935,29 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 烟尘滚滚。
 [[►往前走|街巷-向前01]]</tw-passagedata><tw-passagedata pid="33" name="遭遇" tags="" position="1400,1100" size="100,100">”别紧张，我是来找人的。“
 
-她笑了笑，”你....认识$userName吗？“
+她笑了笑，“你....认识$userName吗？”
 
 [[►不认识。|谈话01]]
 [[►你找Ta有什么事。|谈话02]]
 [[►我就是。|谈话03]]</tw-passagedata><tw-passagedata pid="34" name="谈话01" tags="" position="1575,1150" size="100,100">”那就没办法了——或许我应该往旁边找找。“
 她深吸一口气，之后看看你。
 
-”我们还会再见面的。“
-”你记得要多活一阵哦，别轻易死掉了？“
+“我们还会再见面的。”
+“你记得要多活一阵哦，别轻易死掉了？”
 
 [[►......|谈话结束]]
 </tw-passagedata><tw-passagedata pid="35" name="谈话02" tags="" position="1575,1275" size="100,100">”我想确认$userName是否还活着...“
 
 她深吸一口气，意味深长。
 
-”目前看来...活得还不错？“
+“目前看来...活得还不错？”
 
 [[►......|谈话结束]]</tw-passagedata><tw-passagedata pid="36" name="谈话03" tags="" position="1575,1025" size="100,100">”啊，果然是你...“
 
 她再次笑了笑，语气异常平静。
 
-”我们还会再见面的。“
-”那么——$userName，不要太容易死掉哦。“
+“我们还会再见面的。”
+“那么——$userName，不要太容易死掉哦。”
 
 [[►......|谈话结束]]</tw-passagedata><tw-passagedata pid="37" name="谈话结束" tags="" position="1750,1175" size="100,100">在你开口以前，
 荧绿再次铺满街道，
@@ -979,15 +979,15 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 &lt;&lt;/linkreplace&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;</tw-passagedata><tw-passagedata pid="38" name="检查" tags="" position="600,1200" size="100,100">&quot;目前看来总体是正常的。&quot;
-”但是你的义体...能耗不太对劲。“
+“但是你的义体...能耗不太对劲。”
 
 医生有些欲言又止。
 
-”不像私改...也没安装高耗能应用。“
-”我建议你再单独扫描一下，可能是防火墙的问题。“
+“不像私改...也没安装高耗能应用。”
+“我建议你再单独扫描一下，可能是防火墙的问题。”
 &lt;&lt;linkreplace&quot;......&quot;&gt;&gt;
 
-”...当然，选择权在你。毕竟单独扫描的钱要另算。“
+“...当然，选择权在你。毕竟单独扫描的钱另算。”
 
 [[►接受扫描|接受扫描]]
 [[►拒绝扫描|拒绝扫描]]
@@ -1068,9 +1068,9 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 请各位居民不要擅自外出，
 无比等待网域修复完成。
 
-[[返回主面板◀|初始界面]]</tw-passagedata><tw-passagedata pid="48" name="1.4" tags="" position="475,475" size="100,100">嘿...最近过的怎么样？
+[[►返回主面板|初始界面]]</tw-passagedata><tw-passagedata pid="48" name="1.4" tags="" position="475,475" size="100,100">嘿...最近过的怎么样？
 
-[[返回主面板◀|初始界面]]</tw-passagedata><tw-passagedata pid="49" name="离开基站" tags="" position="500,1500" size="100,100">路上的行人不是很多。
+[[►返回主面板|初始界面]]</tw-passagedata><tw-passagedata pid="49" name="离开基站" tags="" position="500,1500" size="100,100">路上的行人不是很多。
 一天过去，荧绿再次铺满街道。
 烟尘与道路的裂痕隐于夜色，连同人声搅浑。
 
@@ -1080,9 +1080,9 @@ Prosthetic Compone▼nt Co▼ol▼ing.exe Failed
 烟尘与道路的裂痕隐于夜色，连同人声搅浑。
 
 &lt;&lt;linkreplace&quot;►.....&quot;&gt;&gt;
-”找到你了，$userName。“
+“找到你了，$userName。”
 &lt;&lt;linkreplace&quot;►谁？&quot;&gt;&gt;
-”不用在意我哦。“
+“朋友？”
 &lt;&lt;linkreplace&quot;►你......&quot;&gt;&gt;
 ......
 &lt;&lt;linkreplace&quot;►.....&quot;&gt;&gt;
